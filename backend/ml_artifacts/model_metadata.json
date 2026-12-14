@@ -1,0 +1,93 @@
+{
+  "model_name": "nivarana-disruption-ensemble",
+  "model_version": "v2.73d9b1a7e8",
+  "trained_at": "2026-12-14T10:13:50.912742+00:00",
+  "dataset_source": "historical_training.csv",
+  "train_samples": 960,
+  "test_samples": 240,
+  "feature_count": 8,
+  "classes": [
+    "none",
+    "bearing",
+    "cooling_valve",
+    "heater",
+    "spindle"
+  ],
+  "decision_thresholds": {
+    "bearing": 0.26,
+    "cooling_valve": 0.25,
+    "heater": 0.28,
+    "spindle": 0.28
+  },
+  "rf_evaluation": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "roc_auc": 1.0,
+    "confusion_matrix": [
+      [
+        100,
+        0
+      ],
+      [
+        0,
+        140
+      ]
+    ],
+    "labels": [
+      "Healthy (0)",
+      "Disrupted (1)"
+    ]
+  },
+  "xgb_evaluation": {
+    "precision_macro": 1.0,
+    "recall_macro": 1.0,
+    "f1_macro": 1.0,
+    "roc_auc_ovr": 1.0,
+    "confusion_matrix": [
+      [
+        100,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        40,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        36,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        32,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        32
+      ]
+    ],
+    "labels": [
+      "none",
+      "bearing",
+      "cooling_valve",
+      "heater",
+      "spindle"
+    ]
+  },
+  "evaluation_disclaimer": "Held-out 20% test split metrics computed on synthetic demonstration historical data; not validated against live plant failure logs."
+}

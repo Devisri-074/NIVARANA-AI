@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.db
+*.sqlite3
+
+# Node / Vite
+node_modules/
+frontend/dist/
+
+# Environment
+.env
+.venv/
+venv/
+

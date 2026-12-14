@@ -1,0 +1,6 @@
+shift_id,plant_id,production_line,shift_time,workers_required,workers_available,critical_skill_gap
+S-01,PLANT-NORTH,Line A - Body & Stamping,06:00 - 14:00,18,18,None
+S-02,PLANT-NORTH,Line B - Powertrain,14:00 - 22:00,20,15,CNC & Torque Specialists (-5 operators)
+S-03,PLANT-NORTH,Line C - Paint & Final QC,06:00 - 14:00,14,13,1 QC Inspector on leave
+S-04,PLANT-SOUTH,Line D - Cell Stacking,14:00 - 22:00,16,13,Laser Welding Techs (-3 operators)
+S-05,PLANT-SOUTH,Line E - Thermal Pack QC,06:00 - 14:00,12,12,None

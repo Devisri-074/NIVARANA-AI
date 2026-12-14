@@ -1,0 +1,9 @@
+production_id,plant_id,machine_id,production_line,order_priority,target_quantity,actual_quantity,production_date,production_status,downtime_reason
+P-101,PLANT-NORTH,M-101,Line A - Body & Stamping,Urgent,500,420,2026-12-14,Delayed,thermal slowdown 
+P-102,PLANT-NORTH,M-102,Line A - Body & Stamping,Standard,300,295,2026-12-14,On Track,none
+P-103,PLANT-NORTH,M-103,Line B - Powertrain,High,400,362,2026-12-14,At Risk,tool wear
+P-104,PLANT-NORTH,M-104,Line C - Paint & Final QC,Standard,350,348,2026-12-14,On Track,NONE
+P-105,PLANT-NORTH,M-105,Line B - Powertrain,Urgent,450,388,2026-12-14,Delayed,OPERATOR SHORTAGE
+P-201,PLANT-SOUTH,M-201,Line D - Cell Stacking,Urgent,600,495,2026-12-14,Delayed,overheating
+P-202,PLANT-SOUTH,M-202,Line D - Cell Stacking,Standard,400,396,2026-12-14,On Track,none
+P-203,PLANT-SOUTH,M-203,Line E - Thermal Pack QC,High,500,472,2026-12-14,At Risk,material delay

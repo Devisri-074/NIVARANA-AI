@@ -1,0 +1,9 @@
+maintenance_id,plant_id,machine_id,last_maintenance,days_since_maintenance,issue_type,issue_notes,maintenance_status
+MT-201,PLANT-NORTH,M-101,2026-11-06,38,Bearing wear & cooling circuit,Minor thermal spike noted in previous cycle; cooling valve flush overdue.,Overdue
+MT-202,PLANT-NORTH,M-102,2026-12-08,6,Routine calibration,All welds nominal; standby ready for line overflow.,Completed
+MT-203,PLANT-NORTH,M-103,2026-11-20,24,Spindle alignment,Slight chatter detected at high RPM; scheduled for inspection.,Pending
+MT-204,PLANT-NORTH,M-104,2026-12-10,4,Nozzle cleaning,Airflow and pressure stable.,Completed
+MT-205,PLANT-NORTH,M-105,2026-12-05,9,Torque sensor check,Sensor verified within +/- 0.5% tolerance.,Completed
+MT-301,PLANT-SOUTH,M-201,2026-11-10,34,Optics cooling & bearing check,Thermal spike on laser chiller; optic seal inspection overdue.,Overdue
+MT-302,PLANT-SOUTH,M-202,2026-12-09,5,Roll calibration,Coating thickness stable; standby available.,Completed
+MT-303,PLANT-SOUTH,M-203,2026-12-02,12,Thermal probe check,Chamber uniformity verified.,Completed

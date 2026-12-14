@@ -1,0 +1,6 @@
+batch_id,plant_id,machine_id,production_line,inspected_quantity,defective_quantity,defect_type,inspection_date
+B-101,PLANT-NORTH,M-101,Line A - Body & Stamping,120,4,Minor edge burr,2026-12-14
+B-104,PLANT-NORTH,M-103,Line B - Powertrain,100,12,Surface & tolerance deviation,2026-12-14
+B-105,PLANT-NORTH,M-104,Line C - Paint & Final QC,150,2,Minor coat speck,2026-12-14
+B-202,PLANT-SOUTH,M-201,Line D - Cell Stacking,110,10,Weld seam porosity deviation,2026-12-14
+B-203,PLANT-SOUTH,M-203,Line E - Thermal Pack QC,140,2,Seal label alignment,2026-12-14

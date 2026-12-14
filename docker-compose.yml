@@ -1,0 +1,38 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: nivarana
+      POSTGRES_PASSWORD: nivarana_secret
+      POSTGRES_DB: nivarana_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U nivarana -d nivarana_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  backend:
+    build: ./backend
+    environment:
+      DATABASE_URL: postgresql+psycopg2://nivarana:nivarana_secret@postgres:5432/nivarana_db
+      NIVARANA_JWT_SECRET: ${NIVARANA_JWT_SECRET:-change-this-in-production}
+      ALLOWED_ORIGINS: http://localhost,http://127.0.0.1
+    depends_on:
+      postgres:
+        condition: service_healthy
+    ports:
+      - "8000:8000"
+
+  frontend:
+    build: ./frontend
+    depends_on:
+      - backend
+    ports:
+      - "80:80"
+
+volumes:
+  pgdata:

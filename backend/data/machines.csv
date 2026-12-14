@@ -1,0 +1,9 @@
+machine_id,plant_id,machine_name,production_line,machine_type,normal_temp_min,normal_temp_max,normal_vibration_max,normal_pressure_min,normal_pressure_max,status,criticality_weight
+M-101,PLANT-NORTH,Hydraulic Press #1,Line A - Body & Stamping,Stamping Press,65.0,75.0,4.5,100.0,120.0,Running,0.95
+M-102,PLANT-NORTH,Robotic Welder #2,Line A - Body & Stamping,Spot Welder,60.0,74.0,4.0,95.0,115.0,Available,0.8
+M-103,PLANT-NORTH,CNC Machining Center #1,Line B - Powertrain,5-Axis CNC,62.0,75.0,4.2,98.0,118.0,Running,0.9
+M-104,PLANT-NORTH,Automated Paint Booth #1,Line C - Paint & Final QC,Coating Unit,58.0,72.0,3.5,90.0,112.0,Running,0.72
+M-105,PLANT-NORTH,Torque & Assembly Rig #3,Line B - Powertrain,Assembly Station,55.0,70.0,3.8,95.0,115.0,Running,0.78
+M-201,PLANT-SOUTH,Laser Cell Welder #1,Line D - Cell Stacking,Laser Welder,60.0,74.0,4.0,95.0,115.0,Running,0.92
+M-202,PLANT-SOUTH,Electrode Coater #2,Line D - Cell Stacking,Precision Coater,58.0,72.0,3.6,92.0,112.0,Available,0.78
+M-203,PLANT-SOUTH,Pack Thermal QC Rig #1,Line E - Thermal Pack QC,Environmental Chamber,55.0,70.0,3.5,95.0,115.0,Running,0.85

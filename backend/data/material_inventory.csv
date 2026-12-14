@@ -1,0 +1,6 @@
+material_id,plant_id,material_name,production_line,required_quantity,available_quantity,supplier_status,eta_hours
+RM-101,PLANT-NORTH,High-Tensile Steel Coil,Line A - Body & Stamping,1000,620,Delayed,14
+RM-102,PLANT-NORTH,Aluminum Alloy Billets,Line B - Powertrain,800,790,On Time,2
+RM-103,PLANT-NORTH,Automotive Clear Coat Polymer,Line C - Paint & Final QC,500,460,At Risk,6
+RM-201,PLANT-SOUTH,Lithium Cathode Foil,Line D - Cell Stacking,900,540,Delayed,10
+RM-202,PLANT-SOUTH,Thermal Interface Gel,Line E - Thermal Pack QC,600,585,On Time,2
